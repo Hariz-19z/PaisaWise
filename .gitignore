@@ -1,0 +1,22 @@
+# Private financial data
+data/
+*.pdf
+*transaction*.csv
+*paisawise_category_review*.csv
+
+# Private model artifacts
+paisawise_artifacts/
+
+# Archives
+PaisaWise_Project.zip
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and system files
+.env
+.env.*
+.DS_Store
