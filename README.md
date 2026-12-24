@@ -96,6 +96,10 @@ PaisaWise integrates multiple Machine Learning approaches to handle different fi
 
 ---
 
+## Future Scope
+adding Featured Ai chatbot or assistant to the dashboard connecting llm and Rag models 
+
+
 ## 📂 Project Structure
 
 ```text
@@ -114,3 +118,4 @@ PaisaWise/
 ├── .gitignore               # Excluded files and sensitive data
 │
 └── README.md                # Project documentation
+
